@@ -9,6 +9,9 @@ require("nvim-tree").setup {
             quit_on_open = true,
         },
     },
+    renderer = {
+        group_empty = true,
+    },
 }
 -- Set keybinding for 'fe'
 vim.keymap.set('n', '<leader>fe', function()
