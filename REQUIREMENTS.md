@@ -17,7 +17,6 @@
 - `luarocks`
 - `typescript`
 - `typescript-language-server`
-- `intelephense`
 - `copilot-language-server`
 - `tmux` (Linux) / `zellij` (Windows)
 - `claude-cli`
