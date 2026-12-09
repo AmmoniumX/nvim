@@ -29,8 +29,8 @@ vim.api.nvim_create_autocmd('LspAttach', {
       vim.opt.completeopt = { 'menu', 'menuone','noinsert','fuzzy','popup' }
       vim.lsp.completion.enable(true, client.id, ev.buf, { autotrigger = true })
 
-      -- Windows can't set keymaps to <C-Space>, so it uses <C-b> instead
-      if vim.fn.has('unix') then
+      -- Windows can't set keymaps to <C-Space>, so it uses <C-n> instead
+      if vim.fn.has('unix') == 1 then
         -- Set key mapping for Linux and macOS
         vim.keymap.set('i', '<C-Space>', function()
           vim.lsp.completion.get()
