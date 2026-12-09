@@ -15,6 +15,11 @@ vim.lsp.config('lua_ls', {
   }
 })
 
+-- Arch ships qmlls outside PATH; qmlls6 is the PATH-visible wrapper
+vim.lsp.config('qmlls', {
+  cmd = { 'qmlls6' },
+})
+
 -- Enable inlay hints and completion for all LSP clients that support it
 vim.api.nvim_create_autocmd('LspAttach', {
   callback = function(ev)
